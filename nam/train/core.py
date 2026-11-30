@@ -924,9 +924,9 @@ def _get_configs(
         "train_dataloader": {
             "batch_size": batch_size,
             "shuffle": True,
-            "pin_memory": False,
-            "drop_last": False,
-            "num_workers": 8,
+            "pin_memory": True,
+            "drop_last": True,
+            "num_workers": 2,
         },
         "val_dataloader": {},
         "trainer": {"max_epochs": epochs, **device_config},
